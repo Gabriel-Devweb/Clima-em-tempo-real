@@ -1,4 +1,4 @@
-🌦️ Previsão do Tempo
+# 🌦️ Previsão do Tempo
 
 Projeto para consulta de clima em tempo real utilizando a API da OpenWeather.
 O usuário digita o nome da cidade, clica no botão e recebe informações detalhadas sobre o clima.
@@ -6,7 +6,7 @@ O usuário digita o nome da cidade, clica no botão e recebe informações detal
 
 ---
 
-🚀 Tecnologias usadas
+# 🚀 Tecnologias usadas
 
 🔤 HTML5
 
@@ -20,7 +20,7 @@ O usuário digita o nome da cidade, clica no botão e recebe informações detal
 
 ---
 
-📐 Estrutura do projeto
+# 📐 Estrutura do projeto
 
 / ├── index.html
 └── src/
@@ -33,7 +33,7 @@ O usuário digita o nome da cidade, clica no botão e recebe informações detal
 
 ---
 
-🎯 Funcionalidades
+# q🎯 Funcionalidades
 
 🌍 Pesquisa de cidade para obter clima em tempo real
 
@@ -51,7 +51,7 @@ O usuário digita o nome da cidade, clica no botão e recebe informações detal
 
 ---
 
-🌐 Hospedagem
+# 🌐 Hospedagem
 
 > Projeto hospedado no Vercel (https://climaemtemporeal.vercel.app)
 
@@ -60,4 +60,4 @@ O usuário digita o nome da cidade, clica no botão e recebe informações detal
 
 ---
 
-Feito com 💻 por Gabriel • @Gabriel-Devweb
+# Feito com 💻 por Gabriel • @Gabriel-Devweb
