@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+body {
+    background-color: #8ECAE6;
+     min-height: 100vh;
+    display: block;
+    text-align: center;
+    padding: 40px 0;
+}
+h1 {
+    color: #FFB703;
+       text-align: center;
+    font-size: 35px;
+    position: relative;
+    margin-bottom: 30px;
+}
+h1::after {
+        content: '';
+    position: absolute;
+    width: 80px;
+    height: 30px
+    border-radius: 30px;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+}
+main {
+    background-color: #ffffff;
+    width: 350px;
+    margin: 0 auto;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    text-align: left;
+}
+.form-label {
+    font-weight: 600;
+    color: #404044;
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+}
+#input-climate {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #219EBC;
+    font-size: 16px;
+    font-weight: 500;
+    outline: none;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    margin-bottom: 24px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+ #input-climate:focus {
+    border-color: #023047;
+    box-shadow: 0 0 6px #86BBD8;
+} 
+.btn-default {
+    background-color: #8ECAE6;
+    color: black; 
+    border: none;
+    border-radius: 8px;
+    padding: 12px 0;
+    font-weight: 600;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.btn-default:hover {
+    background-color: ##219EBC;
+    color: white;
+}
+#result {
+     text-align: center;
+    color: #272727;
+    font-weight: 600;
+    margin-top: 10px;
+}
